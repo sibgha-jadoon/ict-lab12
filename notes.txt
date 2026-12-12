@@ -1,2 +1,3 @@
 Git is a distributed version control system that tracks changes to files .
 Git lets many developers work on the same project safetly.
+Summary: Git tracks changes and GitHub shares them online.
